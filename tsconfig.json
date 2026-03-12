@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "ES2022",
+        "outDir": "dist",
+        "lib": [
+            "ES2022"
+        ],
+        "sourceMap": true,
+        "rootDir": ".",
+        "strict": true,
+        "esModuleInterop": true
+    },
+    "include": [
+        "src/**/*",
+        "vite.config.ts",
+        "tailwind.config.js",
+        "postcss.config.js"
+    ],
+    "exclude": [
+        "node_modules",
+        ".vscode-test",
+        "src/webview"
+    ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "gemini-dual-pilot",
+  "displayName": "Gemini Dual-Pilot",
+  "description": "Premium multi-agent collaboration extension for Gemini",
+  "version": "0.0.1",
+  "publisher": "antigravity",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "gemini-dual-pilot.openDashboard",
+        "title": "Gemini Dual-Pilot: Open Dashboard",
+        "category": "Gemini"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "gemini-dual-pilot-explorer",
+          "title": "Gemini Dual-Pilot",
+          "icon": "$(rocket)"
+        }
+      ]
+    },
+    "views": {
+      "gemini-dual-pilot-explorer": [
+        {
+          "type": "webview",
+          "id": "gemini-dual-pilot.dashboard",
+          "name": "Collaborative Dashboard"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "dev:webview": "vite",
+    "build:webview": "vite build"
+  },
+  "devDependencies": {
+    "@types/node": "20.x",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/vscode": "^1.90.0",
+    "@typescript-eslint/eslint-plugin": "^7.14.1",
+    "@typescript-eslint/parser": "^7.14.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "autoprefixer": "^10.4.27",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.2.10",
+    "lucide-react": "^0.395.0",
+    "postcss-load-config": "^6.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.3.0",
+    "tailwindcss": "^4.2.1"
+  }
+}

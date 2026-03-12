@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-webview/
+out/
+.vscode-test/
+*.vsix
+.env
+.DS_Store
